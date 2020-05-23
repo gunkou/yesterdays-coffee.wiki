@@ -1,1 +1,1 @@
-Welcome to the yesterdays-coffee wiki!
+ローカル開発環境は、[bitnami/wordpress-nginx](https://hub.docker.com/r/bitnami/wordpress-nginx/)を元に作成します。
