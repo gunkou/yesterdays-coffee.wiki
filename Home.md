@@ -1,1 +1,3 @@
-ローカル開発環境は、[bitnami/wordpress-nginx](https://hub.docker.com/r/bitnami/wordpress-nginx/)を元に作成します。
+- 本番環境は、Google Cloud Platform を使用
+- ローカル開発環境は、[bitnami/wordpress-nginx](https://hub.docker.com/r/bitnami/wordpress-nginx/)を元に作成
+- Wordpressのtheme元は、[UNDERSCORES](https://underscores.me/)を使用
